@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn clean *)",
+      "Bash(where mvn *)",
+      "Read(//c/Users/longtanfei/.m2/**)",
+      "Bash(ls /c/apache-maven*/bin/mvn)",
+      "Bash(ls /c/Program*/apache-maven*/bin/mvn)",
+      "Read(//c//**)",
+      "Bash(find /c -maxdepth 4 -name \"mvn.cmd\")",
+      "Bash(cmd.exe /c \"where mvn\")",
+      "Read(//c/Users/longtanfei/scoop/apps/**)",
+      "Read(//c/Users/longtanfei/.sdkman/candidates/**)",
+      "Bash(env)",
+      "Bash(\"/c/Program Files/JetBrains/IntelliJ IDEA 2024.1.4/plugins/maven/lib/maven3/bin/mvn\" clean compile)",
+      "Bash(cmd.exe *)",
+      "Bash(java -version)",
+      "Bash(curl -sL -o .mvn/wrapper/maven-wrapper.jar \"https://repo.maven.apache.org/maven2/org/apache/maven/wrapper/maven-wrapper/3.3.2/maven-wrapper-3.3.2.jar\")",
+      "Bash(chmod +x \"E:/work/jiban-ai/jiban-server/mvnw\")",
+      "Bash(bash mvnw *)",
+      "WebSearch",
+      "Bash(curl -s http://localhost:8080/api/ai/chat?message=hello -H \"Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiIxIiwiYXBpS2V5Ijoic2stdGVzdGFkbWluMTIzNDU2IiwiaWF0IjoxNzc3MzYxMTU4LCJleHAiOjE3Nzc0NDc1NTh9.5nCkqZn8_U8ASi738u1Jm5VPL8DUvSQNrwwKYdcXW42awGyiHH6X5FK2q6EsOnQrRhtIc23J4suCZb7k6wE_Fg\")",
+      "Bash(echo \"PID: $!\")",
+      "Bash(curl *)",
+      "Bash(netstat -ano)",
+      "Bash(taskkill *)",
+      "Bash(grep -v \"^$\")",
+      "Bash(rm -rf data/)"
+    ]
+  }
+}
